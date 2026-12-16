@@ -1,0 +1,432 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Милютин Барсик Александрович — Профиль специалиста</title>
+
+    <!-- Bootstrap CSS 5.3.3 -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css">
+
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+    <!-- Твои стили -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body class="bg-light text-dark">
+
+    <!-- Навигационная панель -->
+        <nav class="navbar navbar-expand-lg navbar-light bg-white shadow-sm sticky-top container px-4 rounded-bottom">
+        <div class="container-fluid px-0">
+            <a class="navbar-brand fw-bold" href="#home">Барсик Милютин</a>
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNavbar">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="mainNavbar">
+                <ul class="navbar-nav mx-auto mb-2 mb-lg-0">
+                    <li class="nav-item">
+                        <a class="nav-link active" href="#home">Главная</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#about">Обо мне</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#skills">Навыки</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#experience">Опыт</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#projects">Проекты</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#contact">Контакты</a>
+                    </li>
+                </ul>
+
+                <a href="#contact" class="btn btn-primary btn-sm px-3">
+                    Связаться
+                </a>
+            </div>
+        </div>
+    </nav>
+    <!-- Первый экран -->
+        <header id="home" class="py-5 bg-white shadow-sm container px-4 my-4 rounded-3">
+            <div class="row align-items-center g-4">
+                <div class="col-md-5 col-lg-4 text-center">
+                    <img src="images/avatar.jpg" alt="Милютин Барсик Александрович" class="img-fluid rounded-4 shadow avatar-img">
+                </div>
+                <div class="col-md-7 col-lg-8">
+                    <div class="d-flex justify-content-between align-items-start flex-wrap mb-2">
+                        <span class="text-uppercase text-primary fw-semibold small">Привет, меня зовут</span>
+                        <div class="d-flex gap-2">
+                            <a href="#" class="btn btn-outline-secondary btn-sm rounded-circle" aria-label="GitHub"><i class="bi bi-github"></i></a>
+                            <a href="#" class="btn btn-outline-secondary btn-sm rounded-circle" aria-label="Telegram"><i class="bi bi-telegram"></i></a>
+                            <a href="#" class="btn btn-outline-secondary btn-sm rounded-circle" aria-label="Email"><i class="bi bi-envelope"></i></a>
+                        </div>
+                    </div>
+                    <h1 class="display-5 fw-bold mb-2">Милютин Барсик Александрович</h1>
+                    <h2 class="h4 text-primary fw-normal mb-3">Веб-разработчик (Frontend)</h2>
+                    <p class="lead text-muted mb-4">
+                        Создаю современные и удобные веб-приложения с использованием HTML, CSS, JavaScript и Bootstrap. Люблю чистый код, ночной тыгыдык по клавиатуре и продуманный дизайн.
+                    </p>
+                    <div class="d-flex flex-wrap gap-3">
+                        <button type="button" class="btn btn-primary px-4" data-bs-toggle="modal" data-bs-target="#resumeModal">
+                            <i class="bi bi-download me-2"></i>Скачать резюме
+                        </button>
+                        <a href="#contact" class="btn btn-outline-primary px-4">
+                            <i class="bi bi-chat-dots me-2"></i>Связаться
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Карточки достижений -->
+            <div class="row g-3 mt-4">
+                <div class="col-sm-6 col-lg-3">
+                    <div class="card border-0 bg-light h-100 shadow-sm">
+                        <div class="card-body d-flex align-items-center">
+                            <div class="bg-primary bg-opacity-10 text-primary rounded-3 p-3 me-3">
+                                <i class="bi bi-briefcase fs-4"></i>
+                            </div>
+                            <div>
+                                <div class="h4 fw-bold mb-0">3+</div>
+                                <small class="text-muted">Года опыта</small>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-sm-6 col-lg-3">
+                    <div class="card border-0 bg-light h-100 shadow-sm">
+                        <div class="card-body d-flex align-items-center">
+                            <div class="bg-success bg-opacity-10 text-success rounded-3 p-3 me-3">
+                                <i class="bi bi-code-square fs-4"></i>
+                            </div>
+                            <div>
+                                <div class="h4 fw-bold mb-0">10+</div>
+                                <small class="text-muted">Реализованных проектов</small>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-sm-6 col-lg-3">
+                    <div class="card border-0 bg-light h-100 shadow-sm">
+                        <div class="card-body d-flex align-items-center">
+                            <div class="bg-info bg-opacity-10 text-info rounded-3 p-3 me-3">
+                                <i class="bi bi-people fs-4"></i>
+                            </div>
+                            <div>
+                                <div class="h4 fw-bold mb-0">15+</div>
+                                <small class="text-muted">Довольных клиентов</small>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-sm-6 col-lg-3">
+                    <div class="card border-0 bg-light h-100 shadow-sm">
+                        <div class="card-body d-flex align-items-center">
+                            <div class="bg-warning bg-opacity-10 text-warning rounded-3 p-3 me-3">
+                                <i class="bi bi-award fs-4"></i>
+                            </div>
+                            <div>
+                                <div class="h4 fw-bold mb-0">5</div>
+                                <small class="text-muted">Сертификатов</small>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+    </header>
+
+    <!-- Основное содержимое -->
+    <main class="py-5">
+        <div class="container">
+
+            <!-- Обо мне и Навыки -->
+            <section class="row g-4 mb-5">
+                <div id="about" class="col-lg-6">
+                    <div class="card border-0 shadow-sm h-100">
+                        <div class="card-body p-4">
+                            <h3 class="h4 fw-bold mb-3">Обо мне</h3>
+                            <p class="text-muted">
+                                Я — веб-разработчик, специализирующийся на создании адаптивных и интерактивных сайтов. Имею опыт работы с современными технологиями, люблю учиться новому и стремлюсь к созданию качественных и удобных решений для пользователей.
+                            </p>
+                            <ul class="list-group list-group-flush mt-3">
+                                <li class="list-group-item px-0 d-flex justify-content-between">
+                                    <span class="text-muted"><i class="bi bi-person text-primary me-2"></i>Возраст:</span>
+                                    <span class="fw-medium">3 года (21 по кошачьим)</span>
+                                </li>
+                                <li class="list-group-item px-0 d-flex justify-content-between">
+                                    <span class="text-muted"><i class="bi bi-geo-alt text-primary me-2"></i>Город:</span>
+                                    <span class="fw-medium">Йошкар-Ола</span>
+                                </li>
+                                <li class="list-group-item px-0 d-flex justify-content-between">
+                                    <span class="text-muted"><i class="bi bi-envelope text-primary me-2"></i>Email:</span>
+                                    <span class="fw-medium">barsik.milyutin@example.ru</span>
+                                </li>
+                                <li class="list-group-item px-0 d-flex justify-content-between">
+                                    <span class="text-muted"><i class="bi bi-telephone text-primary me-2"></i>Телефон:</span>
+                                    <span class="fw-medium">+7 (999) 123-45-67</span>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <div id="skills" class="col-lg-6">
+                    <div class="card border-0 shadow-sm h-100">
+                        <div class="card-body p-4">
+                            <h3 class="h4 fw-bold mb-3">Мои навыки</h3>
+                            
+                            <div class="mb-3">
+                                <div class="d-flex justify-content-between mb-1">
+                                    <span class="fw-medium">HTML5</span>
+                                    <span class="text-muted">95%</span>
+                                </div>
+                                <div class="progress" style="height: 8px;">
+                                    <div class="progress-bar bg-primary" style="width: 95%;"></div>
+                                </div>
+                            </div>
+
+                            <div class="mb-3">
+                                <div class="d-flex justify-content-between mb-1">
+                                    <span class="fw-medium">CSS3</span>
+                                    <span class="text-muted">90%</span>
+                                </div>
+                                <div class="progress" style="height: 8px;">
+                                    <div class="progress-bar bg-primary" style="width: 90%;"></div>
+                                </div>
+                            </div>
+
+                            <div class="mb-3">
+                                <div class="d-flex justify-content-between mb-1">
+                                    <span class="fw-medium">JavaScript</span>
+                                    <span class="text-muted">80%</span>
+                                </div>
+                                <div class="progress" style="height: 8px;">
+                                    <div class="progress-bar bg-warning" style="width: 80%;"></div>
+                                </div>
+                            </div>
+
+                            <div class="mb-3">
+                                <div class="d-flex justify-content-between mb-1">
+                                    <span class="fw-medium">Bootstrap 5</span>
+                                    <span class="text-muted">85%</span>
+                                </div>
+                                <div class="progress" style="height: 8px;">
+                                    <div class="progress-bar bg-info" style="width: 85%;"></div>
+                                </div>
+                            </div>
+
+                            <div class="mb-0">
+                                <div class="d-flex justify-content-between mb-1">
+                                    <span class="fw-medium">Git и GitHub</span>
+                                    <span class="text-muted">75%</span>
+                                </div>
+                                <div class="progress" style="height: 8px;">
+                                    <div class="progress-bar bg-danger" style="width: 75%;"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Образование и Опыт работы -->
+            <section id="experience" class="row g-4 mb-5">
+                <div class="col-lg-6">
+                    <div class="card border-0 shadow-sm h-100">
+                        <div class="card-body p-4">
+                            <h3 class="h4 fw-bold mb-3"><i class="bi bi-mortarboard text-primary me-2"></i>Образование</h3>
+                            <ul class="list-group list-group-flush">
+                                <li class="list-group-item px-0 py-3">
+                                    <span class="badge bg-primary-subtle text-primary mb-1">2020 — 2024</span>
+                                    <h4 class="h6 fw-bold mb-1">Поволжский государственный технологический университет</h4>
+                                    <p class="text-muted small mb-0">Факультет информатики и вычислительной техники. Направление: Программная инженерия.</p>
+                                </li>
+                                <li class="list-group-item px-0 py-3">
+                                    <span class="badge bg-primary-subtle text-primary mb-1">2018 — 2020</span>
+                                    <h4 class="h6 fw-bold mb-1">Академия цифровых технологий для котиков</h4>
+                                    <p class="text-muted small mb-0">Специальность: Веб-дизайн и фронтенд-разработка.</p>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-6">
+                    <div class="card border-0 shadow-sm h-100">
+                        <div class="card-body p-4">
+                            <h3 class="h4 fw-bold mb-3"><i class="bi bi-briefcase text-primary me-2"></i>Опыт работы</h3>
+                            <ul class="list-group list-group-flush">
+                                <li class="list-group-item px-0 py-3">
+                                    <span class="badge bg-success-subtle text-success mb-1">2024 — настоящее время</span>
+                                    <h4 class="h6 fw-bold mb-1">Frontend-разработчик / Кот-Технолог</h4>
+                                    <p class="text-muted small mb-0">Разработка веб-интерфейсов, верстка на Bootstrap, ревью кода с чашкой кофе и участие в крупных проектах.</p>
+                                </li>
+                                <li class="list-group-item px-0 py-3">
+                                    <span class="badge bg-secondary-subtle text-secondary mb-1">2022 — 2024</span>
+                                    <h4 class="h6 fw-bold mb-1">Веб-разработчик / МурСтудия</h4>
+                                    <p class="text-muted small mb-0">Создание корпоративных сайтов и лендингов, адаптивная верстка, настройка интерактивных элементов.</p>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            <!-- Мои проекты -->
+            <section id="projects" class="mb-5">
+                <div class="d-flex justify-content-between align-items-center mb-4">
+                    <h3 class="h4 fw-bold mb-0">Мои проекты</h3>
+                    <a href="#contact" class="text-decoration-none small fw-semibold">Все проекты <i class="bi bi-arrow-right"></i></a>
+                </div>
+                <div class="row g-4">
+                    <div class="col-md-4">
+                        <div class="card border-0 shadow-sm h-100 project-card">
+                            <img src="images/project-1.jpg" class="card-img-top project-img" alt="Сайт для бизнеса">
+                            <div class="card-body d-flex flex-column">
+                                <h4 class="h5 fw-bold">Сайт для бизнеса</h4>
+                                <p class="text-muted small flex-grow-1">Адаптивный корпоративный портал и внутренняя система документооборота для современного офиса.</p>
+                                <div class="d-flex justify-content-between align-items-center pt-2 border-top">
+                                    <div class="d-flex gap-1 flex-wrap">
+                                        <span class="badge bg-danger-subtle text-danger">HTML</span>
+                                        <span class="badge bg-primary-subtle text-primary">CSS</span>
+                                        <span class="badge bg-info-subtle text-info">Bootstrap</span>
+                                    </div>
+                                    <a href="#projects" class="text-muted" aria-label="Открыть проект"><i class="bi bi-box-arrow-up-right"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-md-4">
+                        <div class="card border-0 shadow-sm h-100 project-card">
+                            <img src="images/project-2.jpg" class="card-img-top project-img" alt="Интернет-магазин">
+                            <div class="card-body d-flex flex-column">
+                                <h4 class="h5 fw-bold">Интернет-магазин</h4>
+                                <p class="text-muted small flex-grow-1">Удобный каталог товаров для котиков и их хозяев с фильтрацией по категориям, когтеточкам и корму.</p>
+                                <div class="d-flex justify-content-between align-items-center pt-2 border-top">
+                                    <div class="d-flex gap-1 flex-wrap">
+                                        <span class="badge bg-danger-subtle text-danger">HTML</span>
+                                        <span class="badge bg-primary-subtle text-primary">CSS</span>
+                                        <span class="badge bg-warning-subtle text-warning">JS</span>
+                                    </div>
+                                    <a href="#projects" class="text-muted" aria-label="Открыть проект"><i class="bi bi-box-arrow-up-right"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-md-4">
+                        <div class="card border-0 shadow-sm h-100 project-card">
+                            <img src="images/project-3.jpg" class="card-img-top project-img" alt="Туристический блог">
+                            <div class="card-body d-flex flex-column">
+                                <h4 class="h5 fw-bold">Туристический блог</h4>
+                                <p class="text-muted small flex-grow-1">Адаптивный блог о путешествиях на поездах с фотогалереей, маршрутами и путевыми заметками.</p>
+                                <div class="d-flex justify-content-between align-items-center pt-2 border-top">
+                                    <div class="d-flex gap-1 flex-wrap">
+                                        <span class="badge bg-danger-subtle text-danger">HTML</span>
+                                        <span class="badge bg-info-subtle text-info">Bootstrap</span>
+                                        <span class="badge bg-success-subtle text-success">Git</span>
+                                    </div>
+                                    <a href="#projects" class="text-muted" aria-label="Открыть проект"><i class="bi bi-box-arrow-up-right"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Контактная форма -->
+            <section id="contact">
+                <div class="card border-0 shadow-sm">
+                    <div class="card-body p-4 p-md-5">
+                        <h3 class="h4 fw-bold mb-1"><i class="bi bi-envelope text-primary me-2"></i>Свяжитесь со мной</h3>
+                        <p class="text-muted small mb-4">Остались вопросы или есть интересный проект? Напишите мне, и я обязательно отвечу!</p>
+                        
+                        <form id="contactForm">
+                            <div class="row g-3 align-items-end">
+                                <div class="col-md-3">
+                                    <label for="userName" class="form-label small fw-medium">Ваше имя</label>
+                                    <input type="text" class="form-control" id="userName" placeholder="Введите имя" required>
+                                </div>
+                                <div class="col-md-3">
+                                    <label for="userEmail" class="form-label small fw-medium">Email</label>
+                                    <input type="email" class="form-control" id="userEmail" placeholder="example@mail.ru" required>
+                                </div>
+                                <div class="col-md-4">
+                                    <label for="userMessage" class="form-label small fw-medium">Сообщение</label>
+                                    <input type="text" class="form-control" id="userMessage" placeholder="Напишите ваше сообщение..." required>
+                                </div>
+                                <div class="col-md-2 d-grid">
+                                    <button type="submit" class="btn btn-primary">
+                                        <i class="bi bi-send me-1"></i>Отправить
+                                    </button>
+                                </div>
+                            </div>
+                        </form>
+
+                        <div id="formAlert" class="alert alert-success mt-3 mb-0 d-none" role="alert">
+                            <i class="bi bi-check-circle-fill me-2"></i>Спасибо! Ваше сообщение успешно отправлено (демонстрационный режим).
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+        </div>
+    </main>
+
+    <!-- Подвал сайта -->
+        <footer class="bg-white text-dark border-top shadow-sm py-4 mt-5 container px-4 rounded-top">
+            <div class="d-flex flex-column flex-md-row justify-content-between align-items-center gap-3">
+                <div>
+                    <div class="fw-bold">Милютин Барсик Александрович</div>
+                    <small class="text-secondary">Веб-разработчик • © 2026</small>
+                </div>
+                <ul class="nav">
+                    <li class="nav-item"><a href="#home" class="nav-link px-2 text-secondary">Главная</a></li>
+                    <li class="nav-item"><a href="#projects" class="nav-link px-2 text-secondary">Проекты</a></li>
+                    <li class="nav-item"><a href="#contact" class="nav-link px-2 text-secondary">Контакты</a></li>
+                </ul>
+                <div class="d-flex gap-3">
+                    <a href="#" class="text-secondary fs-5" aria-label="GitHub"><i class="bi bi-github"></i></a>
+                    <a href="#" class="text-secondary fs-5" aria-label="Telegram"><i class="bi bi-telegram"></i></a>
+                    <a href="#" class="text-secondary fs-5" aria-label="Email"><i class="bi bi-envelope"></i></a>
+                </div>
+            </div>
+    </footer>
+
+    <!-- Модальное окно для резюме -->
+    <div class="modal fade" id="resumeModal" tabindex="-1" aria-labelledby="resumeModalLabel" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title fw-bold" id="resumeModalLabel">Резюме специалиста</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Закрыть"></button>
+                </div>
+                <div class="modal-body">
+                    <p class="mb-2"><strong>ФИО:</strong> Милютин Барсик Александрович</p>
+                    <p class="mb-2"><strong>Должность:</strong> Frontend-разработчик</p>
+                    <p class="mb-2"><strong>Ключевые навыки:</strong> HTML5, CSS3, Bootstrap 5, JavaScript, Git</p>
+                    <p class="text-muted small mb-0">Файл резюме готов к просмотру. В рамках лабораторной работы скачивание работает в демонстрационном режиме.</p>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Закрыть</button>
+                    <button type="button" class="btn btn-primary" data-bs-dismiss="modal">Готово</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="js/script.js"></script>
+
+    <!-- Bootstrap JS Bundle 5.3.3 -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
